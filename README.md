@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi 👋 , I'm Ritik kumar
 
-<!--
-**Ritik3971/Ritik3971** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Data Analyst | GenAI Developer 
 
-Here are some ideas to get you started:
+## About Me
+- 📊 Data Analytics Enthusiast
+- 🤖 Learning GenAI & Machine Learning 
+- 💻 Python.  SQL.  Power BI Developer 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Tech Stack 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+## Highlights
+- 🚀 Building AI Projects
+- 📈 Data Visulization
+- 🧠 Problem Solving
+- 🤝 Open Source Learner
